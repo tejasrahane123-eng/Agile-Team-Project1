@@ -5,4 +5,4 @@ Mini Project for Agile Practical
 TO Understand Agile Methodology and learn team collaboration using Github.
 
 ## Team Members
-1. Tejas RAhane
+1. Tejas Rahane
